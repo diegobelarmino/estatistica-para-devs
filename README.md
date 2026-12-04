@@ -33,6 +33,15 @@ python desafio.py
 
 Os gráficos são salvos na pasta `graficos/`.
 
+Também é possível abrir o notebook [`exercicio_resolucao.ipynb`](exercicio_resolucao.ipynb) — ele já está executado, com a média e os gráficos embutidos.
+
+## 📓 Arquivos
+
+| Arquivo | Descrição |
+| ------- | --------- |
+| `desafio.py` | Solução em script, gera os PNGs em `graficos/` |
+| `exercicio_resolucao.ipynb` | Mesma solução em notebook (formato usado pela Rocketseat) |
+
 ## 📈 Resultado
 
 Dados de faturamento ordenados cronologicamente:
@@ -66,11 +75,14 @@ Dados de faturamento ordenados cronologicamente:
 
 ```
 estatistica-para-devs/
-├── desafio.py           # Script com a solução do desafio
-├── requirements.txt     # Dependências do projeto
-├── graficos/            # Gráficos gerados
+├── desafio.py                  # Script com a solução do desafio
+├── exercicio_resolucao.ipynb   # Solução em notebook (executado)
+├── requirements.txt            # Dependências do projeto
+├── graficos/                   # Gráficos gerados
 │   ├── faturamento_barras.png
 │   └── faturamento_linhas.png
+├── .github/workflows/ci.yml    # CI: roda o script e valida os gráficos
+├── LICENSE                     # MIT
 └── README.md
 ```
 
