@@ -1,5 +1,9 @@
 # Estatística para Devs 📊
 
+[![CI](https://github.com/diegobelarmino/estatistica-para-devs/actions/workflows/ci.yml/badge.svg)](https://github.com/diegobelarmino/estatistica-para-devs/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Desafio do módulo **Estatística para Devs** da jornada de *Machine Learning e Inteligência Artificial* da [Rocketseat](https://app.rocketseat.com.br/projects/desenvolvimento-de-ia-estatistica-para-devs).
 
 O objetivo é tratar um dicionário de faturamento com **Pandas** e gerar visualizações com **Matplotlib**.
@@ -85,6 +89,10 @@ estatistica-para-devs/
 ├── LICENSE                     # MIT
 └── README.md
 ```
+
+## Licença
+
+MIT — veja [LICENSE](LICENSE).
 
 ---
 
